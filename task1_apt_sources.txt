@@ -1,0 +1,11 @@
+deb http://ng.archive.ubuntu.com/ubuntu/ jammy main restricted
+deb http://ng.archive.ubuntu.com/ubuntu/ jammy-updates main restricted
+deb http://ng.archive.ubuntu.com/ubuntu/ jammy universe
+deb http://ng.archive.ubuntu.com/ubuntu/ jammy-updates universe
+deb http://ng.archive.ubuntu.com/ubuntu/ jammy multiverse
+deb http://ng.archive.ubuntu.com/ubuntu/ jammy-updates multiverse
+deb http://ng.archive.ubuntu.com/ubuntu/ jammy-backports main restricted universe multiverse
+deb http://security.ubuntu.com/ubuntu jammy-security main restricted
+deb http://security.ubuntu.com/ubuntu jammy-security universe
+deb http://security.ubuntu.com/ubuntu jammy-security multiverse
+unattended-upgrades/jammy,jammy,now 2.8ubuntu1 all [installed,automatic]
