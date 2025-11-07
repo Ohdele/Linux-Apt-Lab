@@ -1,0 +1,5 @@
+libvorbis-dev: /usr/lib/x86_64-linux-gnu/libvorbis.so
+libvorbis0a: /usr/lib/x86_64-linux-gnu/libvorbis.so.0
+libvorbis0a: /usr/lib/x86_64-linux-gnu/libvorbis.so.0.4.9
+qmmp: /usr/lib/qmmp/plugins/Input/libvorbis.so
+ripoff: /usr/lib/ripoff/plugins/libvorbis.so
